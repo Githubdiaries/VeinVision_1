@@ -6,7 +6,7 @@ PROJECT OVERVIEW
 
 VeinVision is a handheld vein-visualisation project exploring near-infrared (NIR) imaging, computer vision, and visible-light projection.
 
-The current hardware platform is a Raspberry Pi 4B (2 GB RAM) with an IMX219 NoIR camera and an 850 nm infrared LED array.
+The current hardware platform is a Raspberry Pi 5B (8 GB RAM) with an IMX219 NoIR camera and an 850 nm infrared LED array.
 
 The intended system will capture NIR images, process them using OpenCV, and deliver camera video to a laptop browser over HTTP. HLS is the planned video delivery method, with Tailscale providing private remote access.
 
@@ -14,7 +14,7 @@ The intended system will capture NIR images, process them using OpenCV, and deli
 HARDWARE
 --------
 
-- Raspberry Pi 4B, 2 GB RAM
+- Raspberry Pi 5B, 8 GB RAM
 - IMX219 NoIR camera module
 - 850 nm infrared LED array
 - 64 GB microSD card
