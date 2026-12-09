@@ -3,6 +3,7 @@ VeinVision
 
 PROJECT OVERVIEW
 ----------------
+![VeinVision Prototype](./vv.png)
 
 VeinVision is a handheld vein-visualisation project exploring near-infrared (NIR) imaging, computer vision, and visible-light projection.
 
